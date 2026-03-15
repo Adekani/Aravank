@@ -1,0 +1,20 @@
+{
+  "name": "Avarank — The Tetris Experience by Adekani",
+  "short_name": "Avarank",
+  "description": "Premium Tetris experience with themes, stats, and analytics.",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "portrait-primary",
+  "background_color": "#07070f",
+  "theme_color": "#0a0a14",
+  "scope": "./",
+  "lang": "en",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "Avarank-logo.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "Avarank-logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "screenshots": [],
+  "prefer_related_applications": false,
+  "related_applications": []
+}
